@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:56:18.774Z",
+  "generated_at": "2026-12-24T02:12:14.412Z",
   "weekly_reference": [
     {
       "name": "唐綺陽占星幫（Facebook）",
@@ -17,8 +17,8 @@
   "signs": {
     "aries": {
       "date": "2026-12-23",
-      "horoscope": "您天生開朗樂觀的個性，讓您很難接受挫折。當您思考最近對人道主義事業的貢獻時，這件事可能今天會縈繞在您的心頭。避免抱持狹隘的觀點。您的努力確實正在產生影響，即使這種影響並不總是顯而易見。在這條路上繼續前進。久而久之，您會認清自己所做努力的真正價值。",
-      "horoscope_en": "Your naturally cheerful and hopeful disposition makes it challenging for you to come to terms with setbacks. This might be on your mind today as you contemplate your recent contributions to humanitarian causes. Avoid adopting a narrow perspective. Your efforts are indeed making an impact, even if it isn't always visible. Keep pushing forward on this journey. In time, you'll recognize the true value of your endeavors.",
+      "horoscope": "白羊座，是時候採取更放鬆的方式了。當前的星耀影響正為您帶來一股新的耐心與同理心。這正是您所需要的！當您向朋友和同事展現自己柔性的一面時，不妨從小處著手。他們可能還沒有準備好迎接突然的變化，但他們會欣賞這種循序漸進的轉變。專注於聆聽而非說話；這個簡單的調整可以顯著改善您的人際關係。",
+      "horoscope_en": "Aries, it's time to embrace a more relaxed approach. The current planetary influences are ushering in a fresh wave of patience and empathy for you. This is just what you need! Start small as you unveil the softer side of yourself to your friends and colleagues. They may not be ready for a sudden shift, but they'll appreciate the gradual evolution. Focus on listening rather than talking; this simple adjustment can significantly enhance your relationships.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -30,8 +30,8 @@
     },
     "taurus": {
       "date": "2026-12-23",
-      "horoscope": "通常，即使周遭一片混亂，您也能專心致志地完成任務。不過，今天可能會是個例外。空氣中難以預測的能量可能會擾亂您平時的節奏。別為任何未完成的事感到壓力；這只是一天而已。把握這個機會放鬆身心，好好享受。明天您會有充足的時間來處理您的責任。",
-      "horoscope_en": "Typically, you excel at focusing and completing your tasks, even amidst the surrounding chaos. However, today may prove to be an exception. The unpredictable energy in the air might disrupt your usual flow. Don't stress over any unfinished business; it's just one day. Take this opportunity to unwind and enjoy yourself. You'll have plenty of time to tackle your responsibilities tomorrow.",
+      "horoscope": "您是否想過之前為自己設定的那些目標？現在是重新審視並再次下定決心實現這些目標的最佳時機。星象敦促您將身心健康放在首位。您一直忙於工作，以至於抽空運動似乎是一種您無法說服自己去做的放縱行為。實際上，維持健康的生活習慣並滋養您的身體是您絕對不能忽視的要務。您在各方面都對自己要求過高。 在達到臨界點之前，先退一步！",
+      "horoscope_en": "Have you thought about those resolutions you set for yourself before? Now is the perfect moment to revisit and renew your commitment to them. The stars are urging you to prioritize your well-being. You've been so caught up in your work that taking time for exercise seems like an indulgence you can't justify. In reality, maintaining a healthy routine and nourishing your body are essentials you simply can't overlook. You're pushing yourself too hard on all fronts. Take a step back before you reach your breaking point!",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -43,8 +43,8 @@
     },
     "gemini": {
       "date": "2026-12-23",
-      "horoscope": "雙子座，您今天的直覺能力特別敏銳，讓您擁有非凡的洞察力，有些人甚至可能會稱之為預言。這種創造力與直覺的獨特結合讓您能夠對周圍的人產生正面的影響，您也確實以提供明智建議而聞名。不過，今天要謹言慎行；您的話語很有份量，別人正密切關注著。 如果您提出一些匪夷所思的建議，請做好他們會認真看待的準備！",
-      "horoscope_en": "Gemini, your intuitive abilities are particularly heightened today, giving you a remarkable insight that some might even call prophetic. This unique blend of creativity and intuition allows you to positively influence those around you, and you've certainly made a name for yourself as a source of wise counsel. However, exercise caution today; your words carry weight, and others are paying close attention. If you suggest something outlandish, be prepared for them to take it seriously!",
+      "horoscope": "雙子座，現在星象對您有利！您充滿活力與動力，準備好推動您一直在考慮的改變。雖然您手頭上有許多事情要處理，但您絕對有能力應付！首先，請將人際關係擺在首位。請記住，您的親友重視您的陪伴遠勝於您的事業成就。他們渴望與您共度美好時光，因此請努力讓您的生活重拾和諧。",
+      "horoscope_en": "Gemini, the stars are aligning in your favor right now! You have a surge of energy and motivation to initiate the changes you've been contemplating. While there's plenty on your plate, you're more than capable of handling it! Start by prioritizing your relationships. Remember, your loved ones value your presence far more than your career achievements. They crave quality time with you, so make an effort to restore harmony in your life.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -56,8 +56,8 @@
     },
     "cancer": {
       "date": "2026-12-23",
-      "horoscope": "巨蟹座，今天水的影響特別強大。您可能會注意到家中情緒波動加劇。有些家人可能感到不滿，希望有更多空間，或者渴望得到您的關注與愛。找到合適的平衡點可能具有挑戰性。努力滿足每個人的需求，同時確保您自己的願望不會被忽視。",
-      "horoscope_en": "Today, the influence of water is particularly strong, Cancer. You might notice heightened emotions swirling around your home. Some family members could be feeling discontent, seeking either more space or craving your attention and love. Finding the right equilibrium may prove challenging. Strive to meet everyone's needs while ensuring that your own desires are not neglected.",
+      "horoscope": "巨蟹座，您的內心蘊藏著源源不絕的創造力。您已經開始發揮它了嗎？這股靈感浪潮將伴隨您度過下個月，所以請把握機會！擁抱您智慧的另一面——嘗試畫素描、畫畫或寫小說。請記住，重點不在於您創作了什麼，而是創作的行為本身可以為您的思維開闢新的道路。",
+      "horoscope_en": "Cancer, a wellspring of creativity lies within you. Have you started tapping into it yet? This wave of inspiration will be with you for the next month, so seize the opportunity! Embrace a different side of your intellect—try your hand at sketching, painting, or writing fiction. Remember, it’s not about what you create, but the act of creating itself that can open up new pathways in your mind.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -69,8 +69,8 @@
     },
     "leo": {
       "date": "2026-12-23",
-      "horoscope": "獅子座，今天帶來的輕鬆氛圍，甚至有點天馬行空，與您完美契合。經過您一直以來的辛勤工作，現在是時候稍事休息，享受一下休閒時光了。想像一下，您在陽光明媚的草地上翻筋斗——這就是今天的能量！您並非唯一渴望歡樂的人；這種心情正像野火般蔓延開來。擁抱這種歡樂的氛圍，今天把玩樂擺在生產力之前。",
-      "horoscope_en": "Today brings a lighthearted, almost whimsical vibe that resonates perfectly with you, Leo. After all the hard work you've been putting in, it's time to take a breather and enjoy some leisure. Picture yourself doing cartwheels in a sunny meadow—this is the energy of the day! You're not alone in this desire for fun; it's a mood that's spreading like wildfire. Embrace this joyful spirit and prioritize play over productivity today.",
+      "horoscope": "為接下來美好的一天做好準備！星象對您有利，讓您感覺勝利勢在必行。在工作場所，同事會向您尋求指引，認可您的領導特質。與此同時，在您的家中，親友會對您表達感激之情，並給予您溫暖。雖然在賭場試試手氣的刺激感可能很誘人，但請克制衝動行事的慾望。 請記住，您已經沉浸在成功的喜悅中——這一刻的輝煌是您應得的！",
+      "horoscope_en": "Prepare for an amazing day ahead! The stars are aligned in your favor, making it feel like victory is inevitable. At your workplace, colleagues will turn to you for guidance, recognizing your leadership qualities. Meanwhile, at home, your loved ones will shower you with appreciation and warmth. While the thrill of testing your fortune at the casino might be tempting, resist the urge to act on impulse. Remember, you're already basking in success—this moment of brilliance is well-deserved!",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -82,8 +82,8 @@
     },
     "virgo": {
       "date": "2026-12-23",
-      "horoscope": "處女座，今天的主題是放鬆身心，找到內心的平靜。擁抱周圍的寧靜氛圍，與生活中真正重要的事物重新建立連結。您一直忙個不停，您的家人可能覺得自己被忽視了。如果可以的話，請騰出一些時間陪伴他們。他們渴望您的陪伴，也會珍惜與您共度的時光。雖然其他煩惱可能會波動不定，但您與家人的關係始終堅定不移。",
-      "horoscope_en": "Today is all about unwinding and finding your inner peace, Virgo. Embrace the serene vibes around you to reconnect with what truly matters in your life. You've been on the go non-stop, and your family may be feeling a bit overlooked. If you can, carve out some time to be with them. They long for your presence and will appreciate the time spent together. While other worries may fluctuate, the bond with your family remains steadfast.",
+      "horoscope": "處女座，今天是進行自我反思的完美時機。如果您一直為財務問題感到憂心，現在是時候讓這些顧慮煙消雲散了。星象排列顯示您的財務狀況將出現正向轉變。您的辛勤努力即將獲得回報，今天的宇宙能量顯示，您將開始看到成效。好好享受這種平靜的感覺，但別忘了要抵擋住用信用卡大肆揮霍慶祝的誘惑！",
+      "horoscope_en": "Today is perfect for some introspective moments, Virgo. If financial worries have been on your mind, it's time to let those concerns fade away. The stars are aligning to signal a positive shift in your financial situation. Your diligent efforts are set to pay off, and today's cosmic influences suggest that you'll start to see the benefits. Relish this sense of tranquility, but remember to resist the temptation to splurge with your credit cards in celebration!",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -95,8 +95,8 @@
     },
     "libra": {
       "date": "2026-12-23",
-      "horoscope": "天秤座，今天您感覺自己開心得像在雲端上！沉浸在周圍的正面能量中。您的活力感染力十足，身邊的人都被您的喜悅精神所感染。您現在心情慷慨，無論是物質上還是精神上都是如此，到一天結束時，您可能會發現有一群人渴望分享您的富足。不過，明智的做法是在您的熱情中摻入一點謹慎。 將您的慷慨集中在真正值得的少數人身上，會比將自己分散得太過零碎更有意義。",
-      "horoscope_en": "Today, Libra, you’re feeling like you’re on cloud nine! Soak in the positivity around you. Your vibrant energy is infectious, and those close to you are basking in your joyful spirit. You’re in a generous mood, both materially and spiritually, and by the end of the day, you might find a crowd eager to share in your abundance. However, it’s wise to temper your enthusiasm with a bit of caution. Focusing your generosity on a select few who truly deserve it will be more fulfilling than spreading yourself too thin.",
+      "horoscope": "天秤座，今天注定會是美好的一天！這一天充滿了潛力和新的機會。雖然一開始可能相當平淡，但請留意轉變的跡象。您下一個精彩的篇章可能會在最意想不到的地方展開。也許您在雜貨店排隊時會遇到未來的商業合作夥伴，或者在提款機前可能會擦出浪漫的火花。冒險無處不在，相信您一定會發現它！",
+      "horoscope_en": "Libra, today is set to be a delightful experience! The day brims with potential and new chances. While it may start off quite ordinary, stay alert for signs of transformation. Your next exciting chapter could unfold in the most unexpected places. Perhaps you'll encounter a future business collaborator while waiting in line at the grocery store, or a romantic connection might spark at the ATM. Adventure is lurking everywhere—have faith that you'll discover it!",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -108,8 +108,8 @@
     },
     "scorpio": {
       "date": "2026-12-23",
-      "horoscope": "今天是個充滿奇思妙想的日子，非常適合您富有想像力的個性。當您的思緒飄向夢幻世界時，您可能會難以專注於日常事務。擁抱這迷人的氛圍！不妨將您的想法寫在日記中，或探索藏在閣樓裡的寶藏。您可能會發現一些令人愉快的驚喜。當您翻閱舊剪貼簿並回憶童年時，請做好準備，因為您可能會忘記時間的流逝。",
-      "horoscope_en": "Today is a whimsical day perfectly suited to your imaginative nature. You might struggle to concentrate on everyday matters as your mind drifts into a world of dreams. Embrace this enchanting atmosphere! Consider jotting down your thoughts in a journal or exploring the treasures hidden in your attic. You might uncover some delightful surprises. Prepare to lose track of time as you sift through old scrapbooks and reminisce about your childhood.",
+      "horoscope": "從日常工作中稍事休息，將注意力轉移到您的感情生活上！這是一個確實值得您關注的領域。別等著伴侶主動出擊；現在該由您來掌控局面。不妨計劃一次浪漫的短程旅行如何？只要期待未來的美好時光，就能為你們的關係注入活力，點燃激情。請記住，您的承諾應該比您的獨立性更重要。",
+      "horoscope_en": "Take a break from your work routine and shift your focus to your romantic life! This is a domain that truly deserves your attention. Don’t wait for your partner to take the initiative; the ball is in your court. How about planning a romantic getaway? It could rejuvenate your relationship and ignite excitement just by looking forward to the good times ahead. Remember, your commitment should hold more weight than your independence.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -121,8 +121,8 @@
     },
     "sagittarius": {
       "date": "2026-12-23",
-      "horoscope": "您的創造力在與那些有點不走尋常路的人交流時會蓬勃發展。雖然您可能會認為他們古怪，但其他人可能會覺得他們有點與眾不同！從您的角度來看，越獨特越好！您認為這些人會為他們遇到的每個人帶來一種充滿活力的氣質。花點時間思考一下；您可能會發現自己也符合這個描述。 您的活力與想像力為周圍人的生活帶來愉悅的明亮感。",
-      "horoscope_en": "Your creative spirit thrives on connecting with those who are a bit unconventional. While you might label them as eccentric, others might see them as a little out there! From your perspective, the more unique, the better! You believe these individuals bring a vibrant flair to everyone they meet. Take a moment to reflect; you might just find that you fit this description too. Your dynamic energy and imaginative flair bring a delightful brightness to the lives of those around you.",
+      "horoscope": "您今天醒來感覺精力充沛！由於最近的成就，您的自信心正直線上升。花點時間慶祝您的成功，特別是在您的職業生涯中。不過，您的感情關係也需要類似的投入。何不主動出擊？為您和您的另一半安排一個特別的夜晚。只要幾個小時的優質時光，就能真正改變你們的關係！",
+      "horoscope_en": "You wake up today feeling invigorated! Your self-assurance is soaring, thanks to recent achievements. Take a moment to celebrate your successes, particularly in your professional life. However, your romantic relationship could use a similar dose of dedication. Why not take the initiative? Plan a special evening for you and your significant other. Just a few hours of quality time can truly transform your connection!",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -134,8 +134,8 @@
     },
     "capricorn": {
       "date": "2026-12-23",
-      "horoscope": "您認真看待自己的健康，是個重視運動和營養飲食的人。今天，您可能會受到啟發，想探索新的健康之道。如果您一直在與感冒或過敏搏鬥，現在可能是時候考慮一下替代療法了。這些療法正越來越受歡迎，也越來越被大眾接受。不妨考慮嘗試中草藥或針灸；它們可能正是您身體所需要的！",
-      "horoscope_en": "You take your health seriously, standing out as someone who prioritizes exercise and nutritious eating. Today, you might feel inspired to explore new avenues for wellness. If you've been battling a cold or allergies, it could be time to look into alternative treatments. These options are gaining popularity and acceptance. Consider trying Chinese herbs or acupuncture; they might be just what your body needs!",
+      "horoscope": "摩羯座，您與生俱來的同情心今天光芒四射。您對他人的關懷十分深切，這讓您與眾不同。再加上您與生俱來的直覺和同理心，您非常適合從事療癒工作。如果您對目前的工作感到不滿意，這可能表示您從事的領域不適合您。考慮成為諮商師或治療師；您的技能可以為許多人的生活帶來重大改變。",
+      "horoscope_en": "Capricorn, your innate sense of compassion shines brightly today. You possess a deep concern for others that sets you apart. Coupled with your natural intuition and empathy, you are perfectly aligned for a career in healing. If you've been feeling dissatisfied in your current job, it might be a sign that you're not in the right field. Think about pursuing a path as a counselor or therapist; your skills could make a significant difference in the lives of many.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -147,8 +147,8 @@
     },
     "aquarius": {
       "date": "2026-12-23",
-      "horoscope": "水瓶座，如果您願意，今天可能會變得很有趣。擁抱您周圍正在上演的奇特互動。溝通似乎面臨一些障礙，可能會有技術方面的問題，像是手機故障或電腦問題。您和伴侶可能會發現彼此說著完全不同的語言，導致難以表達自己的想法。與其抗拒，不如對這場混亂莞爾一笑。明天，一切都會恢復正常節奏。",
-      "horoscope_en": "Aquarius, today has the potential to become quite amusing if you allow it. Embrace the quirky dynamics unfolding around you. It appears that communication is facing some hurdles, with possible tech troubles like phone glitches or computer issues. You and your partner might find yourselves speaking entirely different languages, making it hard to convey your thoughts. Instead of resisting, just chuckle at the chaos. Tomorrow, everything will return to its usual rhythm.",
+      "horoscope": "最近，您一直在深入反思，並更貼近真實的自己。這種新發現的明晰源自您最近的自我檢視。您確實有能力改變自己的生活；這只需要耐心和投入。您在個人成長方面已經取得了顯著的進步。堅持下去，您會發現自己處境大為好轉。記得要時刻關注自己的目標，但也不要忘記享受過程中的樂趣。",
+      "horoscope_en": "Lately, you've been reflecting deeply and aligning more closely with your true self. This newfound clarity stems from your recent self-examination. You truly have the power to transform your life; it simply requires patience and dedication. You've already made significant strides in your personal growth. Stay the course, and you'll find yourself in a much brighter situation. Remember to keep your goals in sight, but don't lose sight of the joy in the journey.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -160,8 +160,8 @@
     },
     "pisces": {
       "date": "2026-12-23",
-      "horoscope": "雙魚座，今天不是做出堅定承諾的最佳時機，特別是在感情方面。您周圍的能量有助於促進和諧與團結，但請勿將此視為長期束縛自己的訊號。在做出任何長遠的選擇之前，請謹慎行事。如果您正在考慮在職涯或個人生活中做出重大改變，不妨考慮延後決定，直到您有更明確的看法。",
-      "horoscope_en": "Today isn't the best time for making solid commitments, Pisces, particularly in matters of the heart. The energy around you encourages harmony and coming together, but don't interpret this as a cue to tie yourself down for the long haul. Tread lightly before you settle on any lasting choices. If you're contemplating a significant move in your career or personal life, consider postponing your decision until you have a clearer perspective.",
+      "horoscope": "雙魚座，您散發著自信的光芒，前所未有地擁抱真實的自己。您有這麼多成就，卻沒有給自己應得的肯定，這令人感到驚訝。記得從工作中抽身休息一下，與親朋好友聯絡感情。您的奉獻精神令人欽佩，但別讓您的關係被晾在一邊。騰出一些時間，與最重要的人共度美好時光。",
+      "horoscope_en": "Pisces, you're radiating confidence and embracing your true self like never before. With all your achievements, it's surprising that you haven't given yourself the recognition you deserve. Make sure to take a break from your work and connect with friends and family. Your dedication has been admirable, but don't let your relationships take a backseat. Carve out some time to enjoy the company of those who matter most.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"

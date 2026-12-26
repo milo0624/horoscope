@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:07:49.523Z",
+  "generated_at": "2026-12-26T02:00:08.007Z",
   "weekly_reference": [
     {
       "name": "唐綺陽占星幫（Facebook）",
@@ -16,74 +16,9 @@
   },
   "signs": {
     "aries": {
-      "date": "2026-12-24",
-      "horoscope": "暫時離開鎂光燈的焦點，好好評估一下您目前的處境。在採取一些大膽行動後，明智的做法是停下來評估結果。密切留意他人的反應：他們的意見回饋可能會揭示您所忽視的狀況層面。保持開放的心態，不要固守狹隘的觀點。反思您聽到的內容，然後利用這些資訊來拓寬您的視野。",
-      "horoscope_en": "Step out of the spotlight for a moment and take stock of where you stand. After making some daring moves, it’s wise to pause and assess the results. Pay close attention to how others respond—their feedback may reveal aspects of the situation you’ve overlooked. Stay open-minded rather than clinging to a narrow perspective. Reflect on what you hear, then use it to broaden your outlook.",
-      "horoscope_source": {
-        "name": "API Ninjas（英翻中）",
-        "url": "https://api-ninjas.com/api/horoscope"
-      },
-      "lucky_color": "薰衣草紫",
-      "lucky_color_hex": "#B497D6",
-      "lucky_time": "18:00–20:00",
-      "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
-    },
-    "taurus": {
-      "date": "2026-12-24",
-      "horoscope": "金牛座，您今天可能會感覺自己與周圍環境有點格格不入。克制自己堅持一切都按自己方式行事的衝動，為他人的觀點和風格留有餘地。並非每個人都能達到您那樣的投入程度，他們的方法可能與您的不同，但不同並不一定代表更好或更差。",
-      "horoscope_en": "Taurus, you may feel a little out of sync with your circumstances today. Resist the urge to insist that everything be done your way, and make room for others’ viewpoints and styles. Not everyone will match your level of commitment, and their approach may differ from yours—but different doesn’t automatically mean better or worse.",
-      "horoscope_source": {
-        "name": "API Ninjas（英翻中）",
-        "url": "https://api-ninjas.com/api/horoscope"
-      },
-      "lucky_color": "象牙白",
-      "lucky_color_hex": "#EDEAE0",
-      "lucky_time": "06:00–08:00",
-      "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
-    },
-    "gemini": {
-      "date": "2026-12-24",
-      "horoscope": "雙子座，請克制將今天變成競爭的衝動。強行主張自己的觀點只會招致更多反對，所以請退一步，觀察事情的發展。情緒高漲，並非每個人都能理性思考。與一心只想爭論的人講道理，收效甚微。把精力留到更合適的時機吧。",
-      "horoscope_en": "Gemini, resist the urge to turn today into a contest. Pushing your point harder may only invite more resistance, so step back and watch how things unfold. Emotions are running hot, and not everyone is thinking clearly. There’s little to gain by reasoning with someone who’s set on arguing—save your energy for a better moment.",
-      "horoscope_source": {
-        "name": "API Ninjas（英翻中）",
-        "url": "https://api-ninjas.com/api/horoscope"
-      },
-      "lucky_color": "玫瑰粉",
-      "lucky_color_hex": "#E8A0BF",
-      "lucky_time": "12:00–14:00",
-      "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
-    },
-    "cancer": {
-      "date": "2026-12-24",
-      "horoscope": "巨蟹座，請放慢腳步，保持平靜與悠閒，讓自己與周圍的世界和諧共處。平息您的擔憂，相信潛藏在表面之下的智慧。您今天的敏感度和直覺特別強烈，引導您朝著正確的方向前進。不必擔心自己是否準備得夠充分——深呼吸，允許自己休息，相信事情會順利發展。",
-      "horoscope_en": "Settle into a calm, easygoing pace, Cancer, and let yourself move in harmony with the world around you. Quiet your worries and trust the wisdom beneath the surface. Your sensitivity and intuition are especially strong today, guiding you in the right direction. There’s no need to fret about whether you’ve done enough preparation—take a breath, give yourself permission to rest, and trust that things will unfold just fine.",
-      "horoscope_source": {
-        "name": "API Ninjas（英翻中）",
-        "url": "https://api-ninjas.com/api/horoscope"
-      },
-      "lucky_color": "湖水綠",
-      "lucky_color_hex": "#4FB8AF",
-      "lucky_time": "06:00–08:00",
-      "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
-    },
-    "leo": {
-      "date": "2026-12-24",
-      "horoscope": "獅子座，今天不是要證明您是老大——強行掌控只會讓別人提高警覺。不妨以溫暖和理解來領導。將您的熾熱能量轉向自己的目標，讓別人自己掌控方向，而不是試圖替他們掌舵。",
-      "horoscope_en": "Leo, today isn’t about proving you’re in charge—pushing for control may only put others on guard. Lead with warmth and understanding instead. Turn your fiery energy toward your own goals, and let others steer their own path rather than trying to take the wheel for them.",
-      "horoscope_source": {
-        "name": "API Ninjas（英翻中）",
-        "url": "https://api-ninjas.com/api/horoscope"
-      },
-      "lucky_color": "薰衣草紫",
-      "lucky_color_hex": "#B497D6",
-      "lucky_time": "18:00–20:00",
-      "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
-    },
-    "virgo": {
-      "date": "2026-12-24",
-      "horoscope": "處女座，今天的能量有助於進行真誠的對話和處理微妙的事務。您可能會發現自己處在可以坦率談論自己信仰的環境中，所以相信您不必自我審查——其他人對您的感受的接受度可能比您想像的更高。您的情感深度與清醒的頭腦相輔相成，幫助您讀懂言外之意，看清人們話語背後的真相。",
-      "horoscope_en": "Virgo, today’s energy favors heartfelt conversations and delicate matters. You’re likely to find yourself in settings where you can speak openly about what you believe, so trust that you don’t have to censor yourself—others may be more receptive to your feelings than you expect. Your emotional depth is balanced by a clear mind, helping you read between the lines and recognize the truth behind people’s words.",
+      "date": "2026-12-25",
+      "horoscope": "您的輕鬆愉悅的態度可以為這一天較為嚴肅、受限的氛圍增添光彩。儘管如此，專注、務實的態度可能會有助您完成重要的事情——選擇權在您。無論如何，現在都是處理家務和您一直拖延的瑣事的好時機。",
+      "horoscope_en": "Your lighthearted spirit can brighten the day’s more serious, restrictive mood. Still, a focused, no-nonsense approach may help you get important things done—the choice is yours. Either way, this is an ideal time to tackle chores and lingering errands you’ve been putting off.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -93,23 +28,36 @@
       "lucky_time": "16:00–18:00",
       "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
     },
-    "libra": {
-      "date": "2026-12-24",
-      "horoscope": "天秤座，您周圍的氛圍可能感覺沉重且有壓力。當下的情況要求您在感受與務實思考之間取得平衡。在採取行動之前，請從容不迫—停下來評估一下情況，可以讓一切更順利地進行。權衡每個選項，並考慮每個選擇可能會如何影響您周圍的人。",
-      "horoscope_en": "Libra, the mood around you may feel weighty and constraining. Current circumstances are asking you to balance your feelings with practical thinking. Take your time before acting—pausing to assess the situation can make everything flow more easily. Weigh every option and consider how each choice may affect the people around you.",
+    "taurus": {
+      "date": "2026-12-25",
+      "horoscope": "金牛座，美好的一天正等著您。您可能會對周圍的人特別感激和尊重，而您最近付出的努力和精心規劃也開始有成效。其他人很可能會理解您的觀點，使合作順利且成效卓著。由於您的情緒穩定，思緒清晰，您處於有利位置，能夠充分利用這些人際關係。",
+      "horoscope_en": "A bright day is in store for you, Taurus. You may feel especially grateful for and respectful of those around you, while the effort and careful planning you’ve put in recently begin to bring results. Others are likely to understand your perspective, making collaboration smooth and highly productive. With your feelings steady and your mind clear, you’re well placed to make the most of these connections.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
       },
-      "lucky_color": "湖水綠",
-      "lucky_color_hex": "#4FB8AF",
-      "lucky_time": "06:00–08:00",
+      "lucky_color": "松石綠",
+      "lucky_color_hex": "#2E8B8B",
+      "lucky_time": "08:00–10:00",
       "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
     },
-    "scorpio": {
-      "date": "2026-12-24",
-      "horoscope": "天蠍座，就在您覺得全世界都與您作對的時候，情勢正開始好轉。您不必再躲藏起來，讓您的真實本性展現光芒，將會吸引支持您的盟友靠得更近。而且，那種掌控自己世界的默默野心，可能比您最初想像的更容易實現。",
-      "horoscope_en": "Scorpio, just as it seemed the world was against you, the tide is beginning to turn. You don’t have to keep yourself hidden—letting your authentic nature shine will draw supportive allies closer. And that quiet ambition to take charge of your own world may be far more within reach than you first imagined.",
+    "gemini": {
+      "date": "2026-12-25",
+      "horoscope": "雙子座，今天嚴肅、受限的情緒可能會讓您感到精疲力竭。與其逆勢而行，不如根據當天的穩定步調調整您的計畫。處理日常瑣事和一些小問題，設定切實可行的短期目標，並堅持到底。即使是簡單的接地氣任務，像是為植物澆水，也能幫助您善用這種自律的能量。",
+      "horoscope_en": "Gemini, today’s serious, restrictive mood could leave you feeling drained. Rather than push against it, tailor your plans to the day’s steady pace. Tackle everyday chores and minor snags, set practical short-term goals, and see them through. Even simple grounding tasks—like watering your plants—can help you make good use of this disciplined energy.",
+      "horoscope_source": {
+        "name": "API Ninjas（英翻中）",
+        "url": "https://api-ninjas.com/api/horoscope"
+      },
+      "lucky_color": "霧霾藍",
+      "lucky_color_hex": "#7C93AE",
+      "lucky_time": "14:00–16:00",
+      "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
+    },
+    "cancer": {
+      "date": "2026-12-25",
+      "horoscope": "巨蟹座，今天請把注意力拉回現實，仔細觀察周圍發生的事情。您可能忽視了別人一眼就能看出的實際細節，這可能會阻礙您實現目標。將注意力集中在迫在眉睫的專案上。一個切合實際的計畫，加上穩定、有紀律的努力，對您最有幫助。",
+      "horoscope_en": "Cancer, bring your attention back to earth today and take stock of what’s happening around you. You may be overlooking practical details that others can readily see, which could be keeping you from reaching your goal. Give pressing projects the focus they need. A grounded plan, followed by steady, disciplined effort, will serve you best.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -119,36 +67,36 @@
       "lucky_time": "08:00–10:00",
       "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
     },
-    "sagittarius": {
-      "date": "2026-12-24",
-      "horoscope": "射手座，今天，讓您的自我或想像力恣意奔放可能會招致不必要的緊張。人們不太可能被浮誇的表現所蒙蔽，而且他們可能對任何感覺輕浮的事情沒有耐心。不妨退後一步，讓別人來掌舵，同時您則專注於自己的內心世界。如果眼淚在沒有明顯原因的情況下流下來，就讓它流吧——釋放這些情緒可能正是您所需要的。",
-      "horoscope_en": "Sagittarius, today, letting your ego or imagination run wild could invite unnecessary tension. People are unlikely to be taken in by showiness, and they may have little patience for anything that feels frivolous. Consider stepping back and allowing someone else to steer while you tune in to your inner world. If tears come without an obvious reason, let them flow—releasing those emotions may be exactly what you need.",
+    "leo": {
+      "date": "2026-12-25",
+      "horoscope": "獅子座，今天事情的進展速度可能比您希望的要慢，這將考驗您的耐心。克制住為了感覺自己有生產力而匆忙行事的衝動，速度並不總是能帶來更好的結果。相反地，請優先考慮周詳、有效率的工作方式。留意您的努力在哪裡被浪費，並尋找簡化日常作息的方法。",
+      "horoscope_en": "Leo, the day may unfold at a slower pace than you’d like, testing your patience. Resist the urge to rush just to feel productive—speed doesn’t always lead to better results. Instead, prioritize thoughtful, efficient work. Notice where your efforts are being wasted, and look for ways to simplify your daily routine.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
       },
-      "lucky_color": "薰衣草紫",
-      "lucky_color_hex": "#B497D6",
-      "lucky_time": "18:00–20:00",
+      "lucky_color": "鵝黃",
+      "lucky_color_hex": "#F7E17B",
+      "lucky_time": "16:00–18:00",
       "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
     },
-    "capricorn": {
-      "date": "2026-12-24",
-      "horoscope": "摩羯座，您付出的辛勤努力與周密規劃正開始開花結果。保持同理心，留意您的支持可以在哪些方面發揮作用。您的關懷本能正要求有發揮的空間，所以讓您的心引導您，並尊重您的感受。只要注意不要承擔超過您能夠輕鬆應付的負荷。",
-      "horoscope_en": "Capricorn, the diligent effort and thoughtful planning you’ve put in are beginning to bear fruit. Keep your empathy close and notice where your support can make a difference. Your caring instincts are asking for room to shine, so let your heart guide you and honor what you’re feeling. Just be mindful not to take on more than you can comfortably manage.",
+    "virgo": {
+      "date": "2026-12-25",
+      "horoscope": "處女座，今天有極佳的潛力可以完成事情。您可能會在情感上感到有點戒備，或覺得更難建立更深層的連結，但沒有必要勉強。如果現在進行有意義的對話感覺不自然，那就先放著。將您的精力投入到需要您關注的個人與工作事務上。",
+      "horoscope_en": "Virgo, today has excellent potential for getting things done. You might feel a little guarded emotionally or find it harder to connect on a deeper level, but there’s no need to force it. If meaningful conversations don’t feel natural right now, let them wait. Put your energy into the personal and professional tasks that need your attention.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
       },
-      "lucky_color": "日落橙",
-      "lucky_color_hex": "#F4A261",
-      "lucky_time": "12:00–14:00",
+      "lucky_color": "霧霾藍",
+      "lucky_color_hex": "#7C93AE",
+      "lucky_time": "14:00–16:00",
       "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
     },
-    "aquarius": {
-      "date": "2026-12-24",
-      "horoscope": "今天，您可能會覺得待在家附近最開心，沒有必要勉強自己走得更遠。利用這段安靜的時光來煥新您的空間，並將您的存在感融入其中——掛上幾幅畫，瀏覽振奮人心的文章，或欣賞讓您開懷大笑的卡通。讓您的言行舉止保持溫和友善，並讓自己以輕鬆的步調前進。",
-      "horoscope_en": "You may feel happiest staying close to home today, and there’s no need to push yourself to go farther. Use the quiet time to refresh your space and bring your presence into it—hang a few pictures, browse uplifting articles, or enjoy a cartoon that makes you laugh. Keep your words and actions kind and gentle, and let yourself move at an easy pace.",
+    "libra": {
+      "date": "2026-12-25",
+      "horoscope": "今天放慢腳步，給自己時間規劃下一步。平靜、務實的能量有助於將零散的想法轉化為切實可行的計畫。即使進展速度感覺比您希望的慢，也要善用這段停頓期。其他人可能會謹慎表達自己的觀點，這種克制態度能提供有用的觀點。放下干擾，專注於穩固且有意義的事情。",
+      "horoscope_en": "Take a measured pace today and give yourself time to map out your next steps. A calm, practical energy can help turn scattered ideas into grounded plans. Even if momentum feels slower than you’d hoped, use the pause to your benefit. Others may be cautious in their views, and that restraint can offer useful perspective. Set aside distractions and focus on what’s solid and meaningful.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
@@ -158,17 +106,69 @@
       "lucky_time": "20:00–22:00",
       "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
     },
-    "pisces": {
-      "date": "2026-12-24",
-      "horoscope": "雙魚座，今天的形勢正逐漸對您有利，其他人也開始理解您的觀點。相信自己——您有能力實現的成就遠遠超過您可能意識到的。您的深厚情感是力量的泉源，所以讓您的心坦然自信地說出來。",
-      "horoscope_en": "Momentum is shifting in your favor today, Pisces, and others are beginning to understand your point of view. Trust yourself—you have the ability to achieve far more than you may realize. Your deep feelings are a source of strength, so let your heart speak openly and confidently.",
+    "scorpio": {
+      "date": "2026-12-25",
+      "horoscope": "天蠍座，今天是讓自己腳踏實地，專注於實際和物質事務的好日子。您的感受可能有些被壓抑，因此不妨在美麗舒適的環境中尋找一點慰藉。其他人可能會比平時更挑剔，即使是善意的建議也可能讓人感到刺痛。盡力尋找建設性的一面，避免陷入自怨自艾或惡性循環。",
+      "horoscope_en": "Scorpio, today is a good day to ground yourself in the practical and material. Your feelings may seem somewhat held back, so seek a little solace in beautiful, comfortable surroundings. Others may be more critical than usual, and even well-meant advice could sting. Do your best to look for the constructive side and avoid getting pulled into self-pity or a downward spiral.",
       "horoscope_source": {
         "name": "API Ninjas（英翻中）",
         "url": "https://api-ninjas.com/api/horoscope"
       },
-      "lucky_color": "松石綠",
-      "lucky_color_hex": "#2E8B8B",
-      "lucky_time": "08:00–10:00",
+      "lucky_color": "湖水綠",
+      "lucky_color_hex": "#4FB8AF",
+      "lucky_time": "06:00–08:00",
+      "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
+    },
+    "sagittarius": {
+      "date": "2026-12-25",
+      "horoscope": "射手座，今天是讓自己腳踏實地，讓生活變得更有條理的機會。放下您一直躲在背後的面具，誠實地審視自己是誰，以及您是否為自己所看到的人感到自豪。將注意力從干擾事物轉向有意義的進展：處理您的責任，為未來周詳規劃，並節省資源，而非衝動地花費。",
+      "horoscope_en": "Sagittarius, today is a chance to get grounded and bring your life into better order. Set aside any mask you’ve been hiding behind and take an honest look at who you are—and whether you’re proud of the person you see. Trade distractions for meaningful progress: handle your responsibilities, make thoughtful plans for what lies ahead, and save your resources rather than spending them impulsively.",
+      "horoscope_source": {
+        "name": "API Ninjas（英翻中）",
+        "url": "https://api-ninjas.com/api/horoscope"
+      },
+      "lucky_color": "鵝黃",
+      "lucky_color_hex": "#F7E17B",
+      "lucky_time": "16:00–18:00",
+      "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
+    },
+    "capricorn": {
+      "date": "2026-12-25",
+      "horoscope": "摩羯座，今天您幾乎在任何情況下都能游刃有餘。由於有助力在您這邊，請好好利用這一點。您可以在不費力的情況下完成大量工作，這會讓您感到驚訝。您穩定的能力不會被忽視，當任務需要精準度和效率時，您就是不二人選。",
+      "horoscope_en": "Capricorn, you’ll move comfortably through nearly any situation today. With momentum on your side, make the most of it—you can get a surprising amount done without straining. Your steady competence won’t go unnoticed, and when a task calls for precision and efficiency, you’re the natural choice.",
+      "horoscope_source": {
+        "name": "API Ninjas（英翻中）",
+        "url": "https://api-ninjas.com/api/horoscope"
+      },
+      "lucky_color": "丁香紫",
+      "lucky_color_hex": "#C8A2C8",
+      "lucky_time": "10:00–12:00",
+      "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
+    },
+    "aquarius": {
+      "date": "2026-12-25",
+      "horoscope": "今天別指望能引人大笑或得到熱烈回應，即使是您最精彩的笑話，也可能只換來一片寂靜。人們可能顯得戒備或有點緊張，氣氛傾向於謹慎，空氣中還帶有一絲煩躁。選擇需要專注力、穩定規律和務實思考的任務，將這種能量用於工作。現在就完成您的家務和責任，然後為今晚的愉快活動騰出時間。",
+      "horoscope_en": "Don’t count on big laughs or lively responses today—even your best jokes may meet a quiet room. People could seem guarded or a little tense, and the mood favors caution, with a touch of irritability in the air. Put that energy to work by choosing tasks that call for focus, steady routines, and practical thinking. Clear your chores and responsibilities now, then make room for something enjoyable this evening.",
+      "horoscope_source": {
+        "name": "API Ninjas（英翻中）",
+        "url": "https://api-ninjas.com/api/horoscope"
+      },
+      "lucky_color": "湖水綠",
+      "lucky_color_hex": "#4FB8AF",
+      "lucky_time": "06:00–08:00",
+      "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
+    },
+    "pisces": {
+      "date": "2026-12-25",
+      "horoscope": "雙魚座，您今天頭腦清醒的態度可以幫助您針對眼前的最大挑戰做出明智的選擇。保持腳踏實地，專注於接下來的步驟，而不是被捲入熟悉的情緒波動中。接受限制並力行克制，可能正是幫助您更接近目標的關鍵。",
+      "horoscope_en": "Pisces, your clear-headed approach today can help you make sensible choices about the biggest challenges before you. Keep your feet on the ground and focus on the next steps, rather than being pulled into familiar emotional turmoil. Embracing limits and practicing restraint may be exactly what helps you move closer to your goals.",
+      "horoscope_source": {
+        "name": "API Ninjas（英翻中）",
+        "url": "https://api-ninjas.com/api/horoscope"
+      },
+      "lucky_color": "焦糖棕",
+      "lucky_color_hex": "#A9714B",
+      "lucky_time": "10:00–12:00",
       "lucky_disclaimer": "幸運色／幸運時間由本 App 依星座與日期自動生成，非真實命理來源，僅供參考娛樂。"
     }
   }
